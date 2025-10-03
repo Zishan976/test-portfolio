@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Contact - Personal Portfolio" />
+  <meta name="keywords" content="contact, form, map" />
+  <meta name="author" content="Individual Name" />
+  <title>Personal Portfolio - Contact</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <header>
+    <nav>
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="service.html">Service</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="page-title">
+      <h1>Contact Me</h1>
+    </section>
+
+    <section id="direct-contact-info">
+      <h2>Contact Information</h2>
+      <p>Email: example@example.com</p>
+      <p>Phone: +123 456 7890</p>
+      <p>Address: 123 Main Street, City, Country</p>
+    </section>
+
+    <section id="contact-form">
+      <h2>Contact Form</h2>
+      <form id="contactForm" action="#" method="post">
+        <label for="name">Name:</label><br />
+        <input type="text" id="name" name="name" /><br />
+
+        <label for="email">Email:</label><br />
+        <input type="email" id="email" name="email" /><br />
+
+        <label for="message">Message:</label><br />
+        <textarea id="message" name="message" rows="5"></textarea><br />
+
+        <button type="submit">Send</button>
+      </form>
+    </section>
+
+    <section id="google-map">
+      <h2>Find Me Here</h2>
+      <div class="responsive-iframe-container">
+        <iframe class="responsive-iframe" src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d9521.78262162343!2d90.35991729894678!3d23.801092054925455!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sbd!4v1759466758151!5m2!1sen!2sbd" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2024 Personal Portfolio. All rights reserved.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>
